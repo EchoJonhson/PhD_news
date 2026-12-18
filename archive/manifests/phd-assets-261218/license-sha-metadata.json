@@ -2,10 +2,8 @@
  "run": "phd-assets-261218",
  "as_of": "2026-12-18",
  "public_file_count": 136,
- "published_file_count": 135,
- "withheld": [
-  "assets/public/phd-assets-261218/r1-a/35_leo_2023-24_all_data.zip"
- ],
+ "published_file_count": 136,
+ "withheld": [],
  "public_total_bytes": 183453579,
  "licenses": {
   "CC BY 3.0": {
@@ -298,7 +296,7 @@
    "bytes": "73231830",
    "sha256": "c3bac89b0c9a4596126fe26a5352e453d1d2683c8c64f4ceea6bb6da34054370",
    "git_blob_sha1": "ca3f40641b2183efd920083c10a57660606d41b4",
-   "published": "no"
+   "published": "yes"
   },
   {
    "repo_path": "assets/public/phd-assets-261218/r1-a/35_uk_dfe_leo_2023_24.html",
